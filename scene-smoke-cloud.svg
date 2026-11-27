@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160">
+  <defs>
+    <linearGradient id="smoke" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2e5e7" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#aeb5b9" stop-opacity=".68"/>
+    </linearGradient>
+    <filter id="soft-edge" x="-12%" y="-18%" width="124%" height="136%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  <path
+    d="M22 117c-7-8-7-19-1-27 6-9 17-13 30-12 1-15 13-27 29-29 5-15 20-23 36-19 9-16 29-21 45-11 13-13 35-13 48 1 15-8 35-3 43 12 16-2 30 8 33 23 15-1 27 9 29 22 13 1 23 10 23 22 0 11-11 20-25 21l-237 3c-20 0-43-3-53-10z"
+    fill="url(#smoke)"
+    filter="url(#soft-edge)"
+  />
+  <path
+    d="M59 111c18-11 35-7 48 2 17-19 39-17 55-5 17-14 40-12 53 3 19-9 36-6 49 6"
+    fill="none"
+    stroke="#f4f5f5"
+    stroke-linecap="round"
+    stroke-width="5"
+    opacity=".34"
+    filter="url(#soft-edge)"
+  />
+</svg>
